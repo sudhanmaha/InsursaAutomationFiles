@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-50 transition-colors duration-300;
+}
+
+@layer components {
+    /* SMART CARD: White in Light Mode / Glass in Dark Mode */
+    .glass-card {
+        @apply bg-white border border-slate-200 shadow-sm rounded-2xl transition-all duration-300
+               dark:bg-white/5 dark:backdrop-blur-xl dark:border-white/10 dark:shadow-2xl;
+    }
+
+    /* SMART INPUTS: Grey in Light Mode / Dark Glass in Dark Mode */
+    .input-field {
+        @apply w-full p-3 rounded-xl border transition-all duration-300 outline-none
+               bg-slate-50 border-slate-200 text-slate-900 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200
+               dark:bg-black/40 dark:border-white/10 dark:text-white dark:focus:border-indigo-500 dark:focus:ring-indigo-500/20;
+    }
+    
+    /* SMART HEADINGS */
+    .heading-gradient {
+        @apply bg-clip-text text-transparent bg-gradient-to-r 
+               from-indigo-700 to-purple-700 
+               dark:from-indigo-400 dark:via-purple-400 dark:to-cyan-400;
+    }
+}
+
+/* ... existing tailwind imports ... */
+
+@layer utilities {
+  /* Glass Effect Card */
+  .glass-panel {
+    @apply bg-[#1A1A25]/80 backdrop-blur-xl border border-white/5 shadow-xl transition-all duration-300;
+  }
+  
+  /* Translucent Inputs */
+  .glass-input {
+    @apply bg-[#0F0F17]/50 border border-white/10 text-white focus:border-premium-purple/50 focus:ring-1 focus:ring-premium-purple/50 transition-all placeholder:text-slate-600;
+  }
+
+  /* Sidebar Active Item */
+  .nav-item-active {
+    @apply bg-gradient-to-r from-premium-purple/20 to-transparent border-l-4 border-premium-purple text-white;
+  }
+  
+  /* Soft Glow Animation */
+  .glow-text {
+    text-shadow: 0 0 20px rgba(108, 77, 230, 0.5);
+  }
+}
+
+/* Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0F0F17; 
+}
+::-webkit-scrollbar-thumb {
+  background: #2D2D3F; 
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6C4DE6; 
+}

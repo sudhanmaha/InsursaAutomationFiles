@@ -1,0 +1,367 @@
+{
+  "collection": {
+    "_": {
+      "postman_id": "e2fa762f-813c-4855-880e-3b1ceaa943e0",
+      "exporter_id": "47490602",
+      "collection_link": "https://sudhan-79b21cbd-4328060.postman.co/workspace/sudhan's-Workspace~b7bedec6-7254-4cfe-8b5a-2fcd6dec8176/collection/47490602-e2fa762f-813c-4855-880e-3b1ceaa943e0?action=share&source=collection_link&creator=47490602"
+    },
+    "item": [
+      {
+        "id": "df3f28c2-5970-436e-8093-399244a910b2",
+        "name": "New Request",
+        "request": {
+          "url": {
+            "protocol": "https",
+            "port": "7778",
+            "path": [
+              "api",
+              "insurance",
+              "fetch-by-policy"
+            ],
+            "host": [
+              "digital",
+              "qgirco",
+              "com"
+            ],
+            "query": [
+              {
+                "key": "policyNumber",
+                "value": "W G01 2024 04081"
+              }
+            ],
+            "variable": []
+          },
+          "method": "GET"
+        },
+        "response": [],
+        "event": []
+      }
+    ],
+    "event": [],
+    "variable": [],
+    "info": {
+      "_postman_id": "e2fa762f-813c-4855-880e-3b1ceaa943e0",
+      "name": "tes_ui_postamn",
+      "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    }
+  },
+  "environment": {
+    "id": "36baefda-5af8-4be5-8d07-a9cf70a5b343",
+    "values": []
+  },
+  "globals": {
+    "id": "092a0f1c-6438-43a6-a2ec-8177970a5c58",
+    "values": []
+  },
+  "run": {
+    "stats": {
+      "iterations": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "items": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "scripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "requests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 1
+      },
+      "tests": {
+        "total": 1,
+        "pending": 0,
+        "failed": 0
+      },
+      "assertions": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "testScripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      },
+      "prerequestScripts": {
+        "total": 0,
+        "pending": 0,
+        "failed": 0
+      }
+    },
+    "timings": {
+      "responseAverage": 0,
+      "responseMin": 0,
+      "responseMax": 0,
+      "responseSd": 0,
+      "dnsAverage": 0,
+      "dnsMin": 0,
+      "dnsMax": 0,
+      "dnsSd": 0,
+      "firstByteAverage": 0,
+      "firstByteMin": 0,
+      "firstByteMax": 0,
+      "firstByteSd": 0,
+      "started": 1764840112064,
+      "completed": 1764840112476
+    },
+    "executions": [
+      {
+        "cursor": {
+          "position": 0,
+          "iteration": 0,
+          "length": 1,
+          "cycles": 1,
+          "empty": false,
+          "eof": false,
+          "bof": true,
+          "cr": false,
+          "ref": "592189ee-6149-490b-80b4-d0d0a8d99988",
+          "httpRequestId": "13b0a112-77c1-4d41-8c68-0f8f49e0854a"
+        },
+        "item": {
+          "id": "df3f28c2-5970-436e-8093-399244a910b2",
+          "name": "New Request",
+          "request": {
+            "url": {
+              "protocol": "https",
+              "port": "7778",
+              "path": [
+                "api",
+                "insurance",
+                "fetch-by-policy"
+              ],
+              "host": [
+                "digital",
+                "qgirco",
+                "com"
+              ],
+              "query": [
+                {
+                  "key": "policyNumber",
+                  "value": "W G01 2024 04081"
+                }
+              ],
+              "variable": []
+            },
+            "method": "GET"
+          },
+          "response": [],
+          "event": []
+        },
+        "request": {
+          "url": {
+            "protocol": "https",
+            "port": "7778",
+            "path": [
+              "api",
+              "insurance",
+              "fetch-by-policy"
+            ],
+            "host": [
+              "digital",
+              "qgirco",
+              "com"
+            ],
+            "query": [
+              {
+                "key": "policyNumber",
+                "value": "W%20G01%202024%2004081"
+              }
+            ],
+            "variable": []
+          },
+          "header": [
+            {
+              "key": "User-Agent",
+              "value": "PostmanRuntime/7.39.1",
+              "system": true
+            },
+            {
+              "key": "Accept",
+              "value": "*/*",
+              "system": true
+            },
+            {
+              "key": "Cache-Control",
+              "value": "no-cache",
+              "system": true
+            },
+            {
+              "key": "Postman-Token",
+              "value": "02c2f140-fc7d-482a-a5ca-94a81e7b365b",
+              "system": true
+            },
+            {
+              "key": "Host",
+              "value": "digital.qgirco.com:7778",
+              "system": true
+            },
+            {
+              "key": "Accept-Encoding",
+              "value": "gzip, deflate, br",
+              "system": true
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive",
+              "system": true
+            }
+          ],
+          "method": "GET"
+        },
+        "id": "df3f28c2-5970-436e-8093-399244a910b2",
+        "requestError": {
+          "code": "UNABLE_TO_VERIFY_LEAF_SIGNATURE"
+        }
+      }
+    ],
+    "transfers": {
+      "responseTotal": 0
+    },
+    "failures": [
+      {
+        "error": {
+          "code": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
+          "name": "Error",
+          "message": "unable to verify the first certificate",
+          "stack": "Error: unable to verify the first certificate\n    at TLSSocket.onConnectSecure (node:_tls_wrap:1679:34)\n    at TLSSocket.emit (node:events:518:28)\n    at TLSSocket._finishInit (node:_tls_wrap:1078:8)\n    at ssl.onhandshakedone (node:_tls_wrap:864:12)",
+          "checksum": "d770345765b7e542915e81cf2a0cd5f1",
+          "id": "26e7b1a5-f082-402d-bf39-66e7534e9b11",
+          "timestamp": 1764840112463,
+          "stacktrace": [
+            {
+              "fileName": "node:_tls_wrap",
+              "lineNumber": 1679,
+              "functionName": "TLSSocket.onConnectSecure",
+              "typeName": "TLSSocket",
+              "methodName": "onConnectSecure",
+              "columnNumber": 34,
+              "native": false
+            },
+            {
+              "fileName": "node:events",
+              "lineNumber": 518,
+              "functionName": "TLSSocket.emit",
+              "typeName": "TLSSocket",
+              "methodName": "emit",
+              "columnNumber": 28,
+              "native": false
+            },
+            {
+              "fileName": "node:_tls_wrap",
+              "lineNumber": 1078,
+              "functionName": "TLSSocket._finishInit",
+              "typeName": "TLSSocket",
+              "methodName": "_finishInit",
+              "columnNumber": 8,
+              "native": false
+            },
+            {
+              "fileName": "node:_tls_wrap",
+              "lineNumber": 864,
+              "functionName": "ssl.onhandshakedone",
+              "typeName": "ssl",
+              "methodName": "onhandshakedone",
+              "columnNumber": 12,
+              "native": false
+            }
+          ]
+        },
+        "at": "request",
+        "source": {
+          "id": "df3f28c2-5970-436e-8093-399244a910b2",
+          "name": "New Request",
+          "request": {
+            "url": {
+              "protocol": "https",
+              "port": "7778",
+              "path": [
+                "api",
+                "insurance",
+                "fetch-by-policy"
+              ],
+              "host": [
+                "digital",
+                "qgirco",
+                "com"
+              ],
+              "query": [
+                {
+                  "key": "policyNumber",
+                  "value": "W%20G01%202024%2004081"
+                }
+              ],
+              "variable": []
+            },
+            "header": [
+              {
+                "key": "User-Agent",
+                "value": "PostmanRuntime/7.39.1",
+                "system": true
+              },
+              {
+                "key": "Accept",
+                "value": "*/*",
+                "system": true
+              },
+              {
+                "key": "Cache-Control",
+                "value": "no-cache",
+                "system": true
+              },
+              {
+                "key": "Postman-Token",
+                "value": "02c2f140-fc7d-482a-a5ca-94a81e7b365b",
+                "system": true
+              },
+              {
+                "key": "Host",
+                "value": "digital.qgirco.com:7778",
+                "system": true
+              },
+              {
+                "key": "Accept-Encoding",
+                "value": "gzip, deflate, br",
+                "system": true
+              },
+              {
+                "key": "Connection",
+                "value": "keep-alive",
+                "system": true
+              }
+            ],
+            "method": "GET"
+          },
+          "response": [],
+          "event": []
+        },
+        "cursor": {
+          "position": 0,
+          "iteration": 0,
+          "length": 1,
+          "cycles": 1,
+          "empty": false,
+          "eof": false,
+          "bof": true,
+          "cr": false,
+          "ref": "592189ee-6149-490b-80b4-d0d0a8d99988",
+          "httpRequestId": "13b0a112-77c1-4d41-8c68-0f8f49e0854a"
+        }
+      }
+    ],
+    "error": null
+  }
+}

@@ -1,0 +1,40 @@
+{
+	"info": {
+		"_postman_id": "e2fa762f-813c-4855-880e-3b1ceaa943e0",
+		"name": "tes_ui_postamn",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47490602",
+		"_collection_link": "https://sudhan-79b21cbd-4328060.postman.co/workspace/sudhan's-Workspace~b7bedec6-7254-4cfe-8b5a-2fcd6dec8176/collection/47490602-e2fa762f-813c-4855-880e-3b1ceaa943e0?action=share&source=collection_link&creator=47490602"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://digital.qgirco.com:7778/api/insurance/fetch-by-policy?policyNumber=W G01 2024 04081",
+					"protocol": "https",
+					"host": [
+						"digital",
+						"qgirco",
+						"com"
+					],
+					"port": "7778",
+					"path": [
+						"api",
+						"insurance",
+						"fetch-by-policy"
+					],
+					"query": [
+						{
+							"key": "policyNumber",
+							"value": "W G01 2024 04081"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

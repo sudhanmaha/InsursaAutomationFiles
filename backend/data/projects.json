@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1765437719796,
+    "name": "Vitality",
+    "client": "Insursa",
+    "type": "Web",
+    "status": "In Progress",
+    "configs": [
+      {
+        "configId": null,
+        "name": "Individual_Flow",
+        "tool": "Eclipse",
+        "path": "C:\\Users\\Sudhan\\OneDrive - Insursa Inc\\Desktop\\SeleniumTests.jar"
+      }
+    ]
+  },
+  {
+    "id": 1765526248589,
+    "name": "Assar",
+    "client": "Insursa",
+    "type": "API",
+    "status": "In Progress",
+    "configs": [
+      {
+        "configId": null,
+        "name": "ASSAR_API_Flow",
+        "tool": "NodeScript",
+        "path": "assar_api_test_suite.js"
+      }
+    ]
+  }
+]

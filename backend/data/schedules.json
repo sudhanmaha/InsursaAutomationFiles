@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1765437532713,
+    "projectId": "1765526248589",
+    "configId": "ASSAR_API_Flow (NodeScript)",
+    "date": "2025-12-11",
+    "endDate": "2026-01-08",
+    "time": "11:00",
+    "frequency": "Daily",
+    "title": "Assar - Script",
+    "type": "Web",
+    "status": "Scheduled",
+    "created_at": "2025-12-11T07:18:52.713Z",
+    "updated_at": "2025-12-26T05:17:20.706Z"
+  }
+]
